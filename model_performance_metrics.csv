@@ -1,0 +1,6 @@
+Metric,Value
+R² Score,0.9710183919020178
+Mean Absolute Error,0.01899303085683407
+Root Mean Square Error,0.027346710704112095
+Cross-Validation R² Mean,0.9407291264975111
+Cross-Validation R² Std,0.02012236424795632

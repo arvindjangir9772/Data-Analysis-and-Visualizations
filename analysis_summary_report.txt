@@ -1,0 +1,26 @@
+JUMBO & COMPANY - ATTACH % ANALYSIS SUMMARY REPORT
+============================================================
+
+Analysis Date: 2025-12-15 14:19:06
+Total Stores Analyzed: 163
+Time Period: August - December 2025
+
+KEY FINDINGS:
+----------------------------------------
+1. Overall Attach % Trend: Improving (12.9% in Aug to 21.7% in Dec)
+2. Best Performing Region: 3 (28.8%)
+3. Branded vs Non-Branded Difference: 19.7% vs 16.3%
+4. January 2026 Prediction: Overall 22.5% (Change: +0.8%)
+
+TOP 3 STORES FOR JANUARY 2026:
+----------------------------------------
+1. Haryana(M G Road) Br (0): 91.6%
+2. Ts(Bhel) (4): 81.3%
+3. Delhi(Narela) (0): 74.8%
+
+RECOMMENDED ACTIONS:
+----------------------------------------
+1. Focus on High-Potential Stores (10 identified)
+2. Immediate intervention needed for 15 low-performing stores
+3. Share best practices from Delhi_Ncr region
+4. Implement store-tier specific training programs
